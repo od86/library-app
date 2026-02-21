@@ -1,0 +1,10 @@
+<h1><%= @manga.name %></h1>
+<ul>
+  <li>Author: <strong><%= @manga.author %></strong></li>
+  <li>Chapters: <strong><%= @manga.chapters %></strong></li>
+  <li>Finished: <strong><%= @manga.finished %></strong></li>
+</ul>
+<strong><%= "Not" if @manga.withdrawn == true %>Available</strong>
+<%= button_to "Delete", @manga, method: :delete, data: { turbo_confirm: "Are you sure?" } %>
+<div><%= link_to "Edit", edit_manga_path %></div>
+<div><%= link_to "Back", mangas_path %></div>

@@ -1,0 +1,7 @@
+<h1>Manga</h1>
+<% @mangas.each do |manga| %>
+  <div><%= link_to manga.name, manga %></div>
+<% end %>
+<div>
+  <strong><%= link_to "Add manga", new_manga_path %></strong>
+</div>
